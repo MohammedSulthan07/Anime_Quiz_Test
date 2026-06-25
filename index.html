@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Otaku Chronicles - 50 Anime MCQ Challenge</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+            display: ['Syncopate', 'sans-serif'],
+          },
+          colors: {
+            animeDark: '#0B0F19',
+            animeCard: '#151C2C',
+            animePurple: '#7C3AED',
+            animeNeonPink: '#EC4899',
+            animeCyan: '#06B6D4',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom Neon Shadows and Glows */
+    .glow-purple {
+      box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+    }
+    .glow-pink {
+      box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+    }
+    .glow-cyan {
+      box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+    }
+    .text-glow-pink {
+      text-shadow: 0 0 10px rgba(236, 72, 153, 0.6);
+    }
+    /* Hide scrollbars elegantly */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #7C3AED;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="bg-animeDark text-slate-100 font-sans h-full min-h-screen flex flex-col justify-between overflow-x-hidden selection:bg-animeNeonPink selection:text-white">
+
+  <!-- Interactive Background Particles Canvas -->
+  <div class="fixed inset-0 z-0 pointer-events-none opacity-40">
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-animePurple/20 rounded-full blur-[100px]"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-animeNeonPink/20 rounded-full blur-[100px]"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header class="relative z-10 w-full px-6 py-4 border-b border-slate-800 bg-animeDark/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-animePurple to-animeNeonPink flex items-center justify-center font-display text-white text-lg font-bold glow-pink">Ω</div>
+        <div>
+          <h1 class="font-display text-lg tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-animeCyan via-animePurple to-animeNeonPink">OTAKU CHRONICLES</h1>
+          <p class="text-xs text-slate-400">The Ultimate 50-Question Anime Examination</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4 text-sm mt-2 sm:mt-0">
+        <span class="px-3 py-1 rounded-full border border-slate-700 bg-slate-900/50 text-slate-300">
+          Target: <strong class="text-animeNeonPink">90% (45/50)</strong>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="relative z-10 flex-grow max-w-4xl w-full mx-auto px-4 py-8 flex flex-col justify-center">
+    
+    <!-- WELCOME / START SCREEN -->
+    <div id="start-screen" class="bg-animeCard/90 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl backdrop-blur-lg transform transition-all duration-300 glow-purple">
+      <div class="text-center">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-animePurple/20 border border-animePurple/40 text-animeCyan text-sm font-semibold mb-4 tracking-wider uppercase">Are you a true Master?</span>
+        <h2 class="font-display text-3xl sm:text-4xl text-white mb-6 tracking-wide leading-tight">UNLEASH YOUR<br><span class="text-glow-pink text-animeNeonPink">ANIME INTELLECT</span></h2>
+        
+        <p class="text-slate-300 text-base max-w-xl mx-auto mb-8 leading-relaxed">
+          Prepare yourself. This quiz will test your knowledge across 50 detailed questions spanning classics, blockbusters, and modern masterpieces. To unlock the <span class="text-animeCyan font-semibold">Special Java Tasks Repository</span>, you must score at least <strong class="text-animeNeonPink">90%</strong>.
+        </p>
+
+        <!-- Challenge rules grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto mb-8 text-left">
+          <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800">
+            <h3 class="text-animeCyan font-semibold text-sm mb-1">50 MCQs</h3>
+            <p class="text-xs text-slate-400">Carefully curated from multiple franchises</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800">
+            <h3 class="text-animePurple font-semibold text-sm mb-1">Pass Criterion</h3>
+            <p class="text-xs text-slate-400">45 or more correct answers required</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800">
+            <h3 class="text-animeNeonPink font-semibold text-sm mb-1">The Reward</h3>
+            <p class="text-xs text-slate-400">Instantly unlock the GitHub secrets</p>
+          </div>
+        </div>
+
+        <button onclick="startQuiz()" class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-animePurple to-animeNeonPink hover:from-animeNeonPink hover:to-animePurple text-white font-bold tracking-wider hover:scale-[1.02] active:scale-95 transition-all glow-pink">
+          BEGIN THE CHALLENGE
+        </button>
+      </div>
+    </div>
+
+    <!-- ACTIVE QUIZ SCREEN (Hidden by default) -->
+    <div id="quiz-screen" class="hidden bg-animeCard/90 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl backdrop-blur-lg transform transition-all duration-300">
+      
+      <!-- Top Metrics and Progress Bar -->
+      <div class="flex flex-col gap-3 mb-6">
+        <div class="flex justify-between items-center text-sm">
+          <span class="text-slate-400 font-medium">Question <span id="current-index" class="text-animeCyan font-bold">1</span> of <span class="text-slate-300 font-bold">50</span></span>
+          <div class="flex items-center gap-4">
+            <span class="text-xs text-slate-400">Score: <span id="running-score" class="text-green-400 font-bold">0</span></span>
+            <span class="px-2 py-0.5 rounded text-xs bg-slate-800 text-slate-300 font-mono tracking-wider uppercase" id="current-category">General</span>
+          </div>
+        </div>
+        <!-- Progress Bar Track -->
+        <div class="w-full h-3 bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+          <div id="progress-bar" class="h-full bg-gradient-to-r from-animeCyan via-animePurple to-animeNeonPink rounded-full transition-all duration-300" style="width: 2%"></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="mb-8">
+        <h3 id="question-text" class="text-lg sm:text-xl font-semibold text-white leading-relaxed">
+          Loading question...
+        </h3>
+      </div>
+
+      <!-- Options Grid -->
+      <div id="options-container" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+        <!-- JS will populate these buttons -->
+      </div>
+
+      <!-- Feedback Banner / Next Control -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-800 pt-6">
+        <div id="feedback-message" class="text-sm font-semibold flex items-center gap-2 opacity-0 transition-all duration-300">
+          <!-- Populated by JS -->
+        </div>
+        <button id="next-btn" disabled onclick="nextQuestion()" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold flex items-center justify-center gap-2 transition-all">
+          <span>Next Question</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- RESULT / GAME OVER SCREEN (Hidden by default) -->
+    <div id="result-screen" class="hidden bg-animeCard/90 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl backdrop-blur-lg text-center transform transition-all duration-300">
+      
+      <!-- Crown Icon / Warning Icon dynamic badge -->
+      <div id="result-badge" class="w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6">
+        <!-- SVG will be injected here -->
+      </div>
+
+      <h2 id="result-status" class="font-display text-2xl sm:text-3xl mb-2 tracking-wide">
+        <!-- Dynamic header text -->
+      </h2>
+      <p id="result-substatus" class="text-slate-400 text-sm max-w-md mx-auto mb-8">
+        <!-- Dynamic subtitle -->
+      </p>
+
+      <!-- Score Box Widget -->
+      <div class="bg-slate-950/75 rounded-2xl p-6 max-w-sm mx-auto mb-8 border border-slate-800">
+        <div class="text-xs uppercase text-slate-500 tracking-wider font-semibold mb-2">Final Score Analysis</div>
+        <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2" id="final-ratio">
+          0 / 50
+        </div>
+        <div class="text-sm text-slate-400">
+          Accuracy: <span id="final-percentage" class="font-bold text-animeCyan">0%</span>
+        </div>
+        <!-- Success/Fail Criteria marker -->
+        <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-slate-400 flex justify-between">
+          <span>Required Accuracy: 90%</span>
+          <span id="pass-indicator" class="font-semibold text-red-400">Failed</span>
+        </div>
+      </div>
+
+      <!-- Action Area -->
+      <div class="flex flex-col gap-4 max-w-sm mx-auto">
+        <!-- Trigger Button for the Repository (Requires >=90%) -->
+        <a id="repo-button" href="https://github.com/MohammedSulthan07/JavaTasks" target="_blank" class="hidden w-full px-8 py-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-teal-400 hover:to-emerald-500 text-slate-950 font-black tracking-widest text-center shadow-lg transition-all transform hover:scale-105 active:scale-95 duration-200 glow-cyan">
+          🔓 REPOSITORY GRANTED
+        </a>
+
+        <!-- Retry Button (Always visible on failure, optional on success) -->
+        <button id="retry-button" onclick="restartQuiz()" class="w-full px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-all transform hover:scale-105 active:scale-95">
+          RETRY QUEST
+        </button>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="relative z-10 w-full px-6 py-4 text-center text-xs text-slate-500 border-t border-slate-900/60 bg-animeDark/60">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <p>&copy; 2026 Otaku Chronicles. Challenge Crafted with Excellence.</p>
+      <p class="flex items-center gap-1.5 justify-center">
+        <span>Curated for anime enthusiasts</span>
+        <span class="text-animeNeonPink">&hearts;</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Quiz Engine Script -->
+  <script>
+    // 50 Handcrafted Anime Questions from multiple shows
+    const questions = [
+      {
+        q: "Who is the Shinigami who accidentally dropped his Death Note in the human world because he was bored?",
+        o: ["Ryuk", "Rem", "Sidoh", "Gelus"],
+        a: 0,
+        c: "Death Note"
+      },
+      {
+        q: "What is the name of the Nine-Tailed Fox sealed inside Naruto Uzumaki?",
+        o: ["Shukaku", "Kurama", "Gyuki", "Matatabi"],
+        a: 1,
+        c: "Naruto"
+      },
+      {
+        q: "What was the original classification name of the mythical Devil Fruit eaten by Monkey D. Luffy?",
+        o: ["Mera Mera no Mi", "Goro Goro no Mi", "Hito Hito no Mi, Model: Nika", "Ope Ope no Mi"],
+        a: 2,
+        c: "One Piece"
+      },
+      {
+        q: "Who was the visionary and courageous Commander of the Survey Corps prior to Hange Zoë's appointment?",
+        o: ["Levi Ackerman", "Erwin Smith", "Keith Shadis", "Dot Pixis"],
+        a: 1,
+        c: "Attack on Titan"
+      },
+      {
+        q: "Which Breath Style did Tanjiro Kamado originally learn from Sakonji Urokodaki?",
+        o: ["Flame Breathing", "Thunder Breathing", "Water Breathing", "Sun Breathing"],
+        a: 2,
+        c: "Demon Slayer"
+      },
+      {
+        q: "What was Izuku Midoriya's designated status or 'Quirk name' prior to inheriting One For All?",
+        o: ["Quirkless", "Float", "Decay", "Engine"],
+        a: 0,
+        c: "My Hero Academia"
+      },
+      {
+        q: "Who holds the legendary and fearsome title of 'The King of Curses' in Jujutsu Kaisen?",
+        o: ["Suguru Geto", "Mahito", "Ryomen Sukuna", "Hanami"],
+        a: 2,
+        c: "Jujutsu Kaisen"
+      },
+      {
+        q: "What is Goku's biological birth name as designated by his Saiyan heritage?",
+        o: ["Raditz", "Bardock", "Kakarot", "Vegeta"],
+        a: 2,
+        c: "Dragon Ball Z"
+      },
+      {
+        q: "What is the State Alchemist title awarded to Edward Elric in Fullmetal Alchemist?",
+        o: ["Flame Alchemist", "Strong-Arm Alchemist", "Fullmetal Alchemist", "Crystal Alchemist"],
+        a: 2,
+        c: "Fullmetal Alchemist"
+      },
+      {
+        q: "What is the name of Ichigo Kurosaki's primary Zanpakuto?",
+        o: ["Zabimaru", "Senbonzakura", "Hyorinmaru", "Zangetsu"],
+        a: 3,
+        c: "Bleach"
+      },
+      {
+        q: "What is Gon Freecss's signature Rock-Paper-Scissors Nen ability called?",
+        o: ["Jajanken", "Bungee Gum", "Emperor Time", "Godspeed"],
+        a: 0,
+        c: "Hunter x Hunter"
+      },
+      {
+        q: "What is Rintaro Okabe's theatrical, self-proclaimed mad scientist alter-ego name?",
+        o: ["John Titor", "Hououin Kyouma", "Daru", "Mister Braun"],
+        a: 1,
+        c: "Steins;Gate"
+      },
+      {
+        q: "Which unique, dual-wielding Sword Skill does Kirito possess exclusively in Sword Art Online?",
+        o: ["Star Splash", "Starburst Stream", "Double Circular", "Dual Blades"],
+        a: 3,
+        c: "Sword Art Online"
+      },
+      {
+        q: "Who is Ken Kaneki's favorite literary author, whose books he frequently reads?",
+        o: ["Sen Takatsuki", "Osamu Dazai", "Soseki Natsume", "Ryunosuke Akutagawa"],
+        a: 0,
+        c: "Tokyo Ghoul"
+      },
+      {
+        q: "What is the official designation of the Evangelion unit piloted by Shinji Ikari?",
+        o: ["Eva Unit-00", "Eva Unit-02", "Eva Unit-01", "Eva Unit-05"],
+        a: 2,
+        c: "Neon Genesis Evangelion"
+      },
+      {
+        q: "Which immortal character bestows Lelouch vi Britannia with his power of Geass?",
+        o: ["V.V.", "C.C.", "Charles zi Britannia", "Suzaku Kururugi"],
+        a: 1,
+        c: "Code Geass"
+      },
+      {
+        q: "For how many consecutive years did Saitama train intensely to achieve his ultimate physical strength?",
+        o: ["1 year", "5 years", "3 years", "10 years"],
+        a: 2,
+        c: "One Punch Man"
+      },
+      {
+        q: "What is the civilian nickname of the powerful psychic protagonist Shigeo Kageyama?",
+        o: ["Mob", "Reigen", "Dimple", "Ritsu"],
+        a: 0,
+        c: "Mob Psycho 100"
+      },
+      {
+        q: "What is the name of the powerful, close-range Stand manifested by Jotaro Kujo?",
+        o: ["The World", "Star Platinum", "Crazy Diamond", "Hermit Purple"],
+        a: 1,
+        c: "JoJo's Bizarre Adventure"
+      },
+      {
+        q: "What military-grade cybernetic speed implant does David Martinez install in his back?",
+        o: ["Mantis Blades", "Sandevistan", "Gorilla Arms", "Mono-Wire"],
+        a: 1,
+        c: "Cyberpunk: Edgerunners"
+      },
+      {
+        q: "What is the name of the cute, orange Chainsaw Devil pup that fuses with Denji?",
+        o: ["Kon", "Pochita", "Power", "Makima"],
+        a: 1,
+        c: "Chainsaw Man"
+      },
+      {
+        q: "What supernatural ability does Anya Forger secretly use to assist Loid and Yor?",
+        o: ["Telekinesis", "Invisibility", "Telepathy", "Precognition"],
+        a: 2,
+        c: "Spy x Family"
+      },
+      {
+        q: "What is the name of the rural, mountainous town where Mitsuha Miyamizu lives?",
+        o: ["Itomori", "Shibuya", "Miyakami", "Kamisaka"],
+        a: 0,
+        c: "Your Name"
+      },
+      {
+        q: "What is Violet Evergarden's role or military-associated rank before becoming an Auto Memory Doll?",
+        o: ["Field Doctor", "Child Soldier / Weapon", "Naval Captain", "Royal Guard"],
+        a: 1,
+        c: "Violet Evergarden"
+      },
+      {
+        q: "What specific executive student council position is held by Chika Fujiwara?",
+        o: ["President", "Vice-President", "Treasurer", "Secretary"],
+        a: 3,
+        c: "Kaguya-sama: Love is War"
+      },
+      {
+        q: "What designated volleyball court position does Shoyo Hinata play for Karasuno High?",
+        o: ["Libero", "Setter", "Middle Blocker", "Wing Spiker"],
+        a: 2,
+        c: "Haikyuu!!"
+      },
+      {
+        q: "Who served as the legendary Fourth Hokage of the Hidden Leaf Village?",
+        o: ["Hashirama Senju", "Tobirama Senju", "Minato Namikaze", "Hiruzen Sarutobi"],
+        a: 2,
+        c: "Naruto"
+      },
+      {
+        q: "What is the enigmatic world-class detective 'L's real full legal name?",
+        o: ["L Lawliet", "Light Yagami", "Nate River", "Mihael Keehl"],
+        a: 0,
+        c: "Death Note"
+      },
+      {
+        q: "Who is the very first official nakama / crew member to join Luffy's Straw Hat Pirates?",
+        o: ["Nami", "Roronoa Zoro", "Usopp", "Sanji"],
+        a: 1,
+        c: "One Piece"
+      },
+      {
+        q: "Which defensive concentric outer wall was first breached by the Colossal Titan?",
+        o: ["Wall Rose", "Wall Maria", "Wall Sina", "Wall Sheena"],
+        a: 1,
+        c: "Attack on Titan"
+      },
+      {
+        q: "Who is the fiery, justice-loving Flame Hashira in Demon Slayer?",
+        o: ["Giyu Tomioka", "Kyojuro Rengoku", "Tengen Uzui", "Muichiro Tokito"],
+        a: 1,
+        c: "Demon Slayer"
+      },
+      {
+        q: "What is the name of Gojo Satoru's barrier-space manipulation technique that manifests infinity?",
+        o: ["Six Eyes", "Limitless", "Red & Blue", "Hollow Purple"],
+        a: 1,
+        c: "Jujutsu Kaisen"
+      },
+      {
+        q: "In the original Dragon Ball series, who tragically crushed Grandpa Gohan to death?",
+        o: ["Mercenary Tao", "King Piccolo", "Goku (in Great Ape Form)", "Emperor Pilaf"],
+        a: 2,
+        c: "Dragon Ball"
+      },
+      {
+        q: "Who is the battle-crazed Captain of the Soul Reaper's 11th Division?",
+        o: ["Kenpachi Zaraki", "Byakuya Kuchiki", "Toshiro Hitsugaya", "Shunsui Kyoraku"],
+        a: 0,
+        c: "Bleach"
+      },
+      {
+        q: "What notorious family occupation does Killua Zoldyck belong to?",
+        o: ["Elite Soldiers", "Professional Hunters", "Master Assassins", "Blacklist Bounty Hunters"],
+        a: 2,
+        c: "Hunter x Hunter"
+      },
+      {
+        q: "What is widely designated as the ultimate forbidden act / taboo in the science of Alchemy?",
+        o: ["Gold Transmutation", "Human Transmutation", "Weapon Manifestation", "Soul Binding"],
+        a: 1,
+        c: "Fullmetal Alchemist"
+      },
+      {
+        q: "Which specific magical squad does Asta join at the Clover Kingdom's Magic Knights entrance exam?",
+        o: ["Golden Dawn", "Crimson Lions", "Black Bulls", "Silver Eagles"],
+        a: 2,
+        c: "Black Clover"
+      },
+      {
+        q: "What type of elemental Lost Magic does Natsu Dragneel utilize?",
+        o: ["Ice-Make Magic", "Celestial Spirit Magic", "Fire Dragon Slayer Magic", "Requip Magic"],
+        a: 2,
+        c: "Fairy Tail"
+      },
+      {
+        q: "Who is the biological devilish father of Rin and Yukio Okumura?",
+        o: ["Satan", "Mephisto Pheles", "Amaimon", "Shiro Fujimoto"],
+        a: 0,
+        c: "Blue Exorcist"
+      },
+      {
+        q: "What classical musical instrument does Kaori Miyazono passionately play?",
+        o: ["Piano", "Flute", "Cello", "Violin"],
+        a: 3,
+        c: "Your Lie in April"
+      },
+      {
+        q: "What is Senku Ishigami's signature catchphrase regarding certainty and precision?",
+        o: ["Ten billion percent", "One million percent", "Absolutely logical", "Scientific victory"],
+        a: 0,
+        c: "Dr. Stone"
+      },
+      {
+        q: "Who is the cold-blooded leader of the mercenaries who assassinated Thorfinn's father, Thors?",
+        o: ["Askeladd", "Floki", "Bjorn", "Thorkell"],
+        a: 0,
+        c: "Vinland Saga"
+      },
+      {
+        q: "What is Subaru Natsuki's unique, pain-inducing resurrection magic called?",
+        o: ["Gate of Babylon", "Return by Death", "Chrono Trigger", "Unending Loop"],
+        a: 1,
+        c: "Re:Zero"
+      },
+      {
+        q: "What is the extreme top flying and operational speed of the bizarre teacher Koro-sensei?",
+        o: ["Mach 1", "Mach 5", "Mach 20", "Mach 50"],
+        a: 2,
+        c: "Assassination Classroom"
+      },
+      {
+        q: "What is the legendary historical identity of Saber in Fate/Zero?",
+        o: ["Joan of Arc", "King Arthur", "Alexander the Great", "Gilgamesh"],
+        a: 1,
+        c: "Fate/Zero"
+      },
+      {
+        q: "What is the absolute undefeated gaming username shared by siblings Sora and Shiro?",
+        o: ["Blank", "Neo", "Zero", "Alpha"],
+        a: 0,
+        c: "No Game No Life"
+      },
+      {
+        q: "What signature accessory is iconic to Kamina from Gurren Lagann?",
+        o: ["Pointy orange sunglasses", "A red headband", "A white cloak", "A silver katana"],
+        a: 0,
+        c: "Gurren Lagann"
+      },
+      {
+        q: "What was the original video game player username of Ainz Ooal Gown before renaming himself?",
+        o: ["Touch Me", "Momonga", "Tabula Smaragdina", "Herohero"],
+        a: 1,
+        c: "Overlord"
+      },
+      {
+        q: "What is the name of Spike Spiegel's retrofitted, high-speed customized space fighter ship?",
+        o: ["Bebop", "Swordfish II", "Red Tail", "Hammerhead"],
+        a: 1,
+        c: "Cowboy Bebop"
+      },
+      {
+        q: "What is Sailor Moon's original civilian schoolgirl name?",
+        o: ["Ami Mizuno", "Rei Hino", "Usagi Tsukino", "Minako Aino"],
+        a: 2,
+        c: "Sailor Moon"
+      }
+    ];
+
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let selectedAnswerIndex = null;
+    let isAnswerChecked = false;
+
+    // Shuffle questions utility (Fisher-Yates)
+    function shuffleArray(array) {
+      for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+      }
+    }
+
+    // Start Game Initialization
+    function startQuiz() {
+      // Shuffle questions to make it dynamic
+      shuffleArray(questions);
+      currentQuestionIndex = 0;
+      score = 0;
+      selectedAnswerIndex = null;
+      isAnswerChecked = false;
+
+      // Update HUD
+      document.getElementById("running-score").innerText = `0 / 50`;
+      
+      // UI Transitions
+      document.getElementById("start-screen").classList.add("hidden");
+      document.getElementById("result-screen").classList.add("hidden");
+      document.getElementById("quiz-screen").classList.remove("hidden");
+
+      renderQuestion();
+    }
+
+    // Render current question
+    function renderQuestion() {
+      const currentQuestion = questions[currentQuestionIndex];
+      isAnswerChecked = false;
+      selectedAnswerIndex = null;
+
+      // Update question headers & progress
+      document.getElementById("current-index").innerText = currentQuestionIndex + 1;
+      document.getElementById("current-category").innerText = currentQuestion.c || "Anime Trivia";
+      document.getElementById("question-text").innerText = currentQuestion.q;
+
+      // Update Progress Bar width
+      const progressPercent = ((currentQuestionIndex + 1) / questions.length) * 100;
+      document.getElementById("progress-bar").style.width = `${progressPercent}%`;
+
+      // Next Button Reset
+      const nextBtn = document.getElementById("next-btn");
+      nextBtn.disabled = true;
+      nextBtn.classList.remove("bg-animePurple", "glow-purple");
+      nextBtn.classList.add("bg-slate-800");
+
+      // Reset Feedback
+      const feedback = document.getElementById("feedback-message");
+      feedback.style.opacity = "0";
+
+      // Render Option buttons
+      const optionsContainer = document.getElementById("options-container");
+      optionsContainer.innerHTML = "";
+
+      currentQuestion.o.forEach((option, idx) => {
+        const btn = document.createElement("button");
+        btn.id = `opt-${idx}`;
+        btn.className = "group relative w-full p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 text-left hover:border-animePurple hover:bg-slate-800/40 transition-all duration-200 focus:outline-none flex items-center justify-between";
+        btn.onclick = () => selectOption(idx);
+
+        btn.innerHTML = `
+          <div class="flex items-center gap-4">
+            <span class="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center font-bold text-xs group-hover:bg-animePurple/20 group-hover:border-animePurple group-hover:text-white transition-all">
+              ${String.fromCharCode(65 + idx)}
+            </span>
+            <span class="text-sm sm:text-base font-medium text-slate-200 group-hover:text-white transition-all">${option}</span>
+          </div>
+          <span class="indicator-icon opacity-0 w-6 h-6 rounded-full flex items-center justify-center transition-all"></span>
+        `;
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    // User chooses an option
+    function selectOption(index) {
+      if (isAnswerChecked) return;
+
+      const currentQuestion = questions[currentQuestionIndex];
+      isAnswerChecked = true;
+      selectedAnswerIndex = index;
+
+      // Disable all other options
+      const optionsContainer = document.getElementById("options-container");
+      const buttons = optionsContainer.getElementsByTagName("button");
+
+      const correctIndex = currentQuestion.a;
+      const isCorrect = index === correctIndex;
+
+      if (isCorrect) {
+        score++;
+        document.getElementById("running-score").innerText = `${score} / 50`;
+      }
+
+      // Stylize options to reflect feedback instantly
+      for (let i = 0; i < buttons.length; i++) {
+        const btn = buttons[i];
+        btn.onclick = null; // Remove click capability
+        btn.classList.remove("hover:border-animePurple", "hover:bg-slate-800/40");
+        const iconContainer = btn.querySelector(".indicator-icon");
+
+        if (i === correctIndex) {
+          // Correct option style (glowing green)
+          btn.classList.add("border-emerald-500", "bg-emerald-500/10");
+          iconContainer.classList.add("bg-emerald-500", "text-slate-950", "opacity-100");
+          iconContainer.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>`;
+        } else if (i === index) {
+          // Selected incorrect style (glowing red)
+          btn.classList.add("border-red-500", "bg-red-500/10");
+          iconContainer.classList.add("bg-red-500", "text-white", "opacity-100");
+          iconContainer.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M6 18L18 6M6 6l12 12"></path></svg>`;
+        } else {
+          btn.classList.add("opacity-40");
+        }
+      }
+
+      // Show Feedback Banner
+      const feedback = document.getElementById("feedback-message");
+      if (isCorrect) {
+        feedback.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> <span class="text-emerald-400">Excellent! Correct Answer</span>`;
+      } else {
+        feedback.innerHTML = `<span class="w-2 h-2 rounded-full bg-red-500"></span> <span class="text-red-400">Incorrect! The answer was ${String.fromCharCode(65 + correctIndex)}</span>`;
+      }
+      feedback.style.opacity = "1";
+
+      // Activate Next Button
+      const nextBtn = document.getElementById("next-btn");
+      nextBtn.removeAttribute("disabled");
+      nextBtn.classList.remove("bg-slate-800");
+      nextBtn.classList.add("bg-animePurple", "glow-purple");
+    }
+
+    // Advance to next question or show results
+    function nextQuestion() {
+      currentQuestionIndex++;
+      if (currentQuestionIndex < questions.length) {
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    // End-game screen handler
+    function showResults() {
+      // UI Transitions
+      document.getElementById("quiz-screen").classList.add("hidden");
+      const resultScreen = document.getElementById("result-screen");
+      resultScreen.classList.remove("hidden");
+
+      const percentage = Math.round((score / questions.length) * 100);
+      document.getElementById("final-ratio").innerText = `${score} / 50`;
+      
+      const percentLabel = document.getElementById("final-percentage");
+      percentLabel.innerText = `${percentage}%`;
+
+      const badge = document.getElementById("result-badge");
+      const status = document.getElementById("result-status");
+      const substatus = document.getElementById("result-substatus");
+      const repoBtn = document.getElementById("repo-button");
+      const retryBtn = document.getElementById("retry-button");
+      const passIndicator = document.getElementById("pass-indicator");
+
+      // 90% logic (Requires 45 out of 50 correct)
+      if (percentage >= 90) {
+        badge.className = "w-20 h-20 mx-auto rounded-3xl flex items-center justify-center mb-6 bg-emerald-500/20 text-emerald-400 glow-cyan border border-emerald-500/40";
+        badge.innerHTML = `
+          <svg class="w-10 h-10 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+          </svg>
+        `;
+        status.innerHTML = `<span class="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-teal-300 font-display">CHAMPION RANK ACHIEVED!</span>`;
+        substatus.innerText = "Incredible! Your anime knowledge exceeds the 90% threshold. You have earned unlimited access to the repository below.";
+        
+        passIndicator.className = "font-bold text-emerald-400";
+        passIndicator.innerText = "PASSED";
+
+        repoBtn.classList.remove("hidden");
+        retryBtn.classList.add("bg-slate-900", "border", "border-slate-800");
+        retryBtn.classList.remove("bg-slate-800", "hover:bg-slate-700");
+        retryBtn.innerText = "RUN AGAIN FOR FUN";
+      } else {
+        badge.className = "w-20 h-20 mx-auto rounded-3xl flex items-center justify-center mb-6 bg-red-500/20 text-red-400 glow-pink border border-red-500/40";
+        badge.innerHTML = `
+          <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+          </svg>
+        `;
+        status.innerHTML = `<span class="text-animeNeonPink font-display">Otaku Level: AMATEUR</span>`;
+        substatus.innerText = `You did not meet the 90% requirement (45/50 correct). Improve your score to unlock the special repository link!`;
+        
+        passIndicator.className = "font-bold text-red-400";
+        passIndicator.innerText = "FAILED";
+
+        repoBtn.classList.add("hidden");
+        retryBtn.className = "w-full px-8 py-4 rounded-xl bg-gradient-to-r from-animePurple to-animeNeonPink hover:from-animeNeonPink hover:to-animePurple text-white font-bold transition-all transform hover:scale-105 active:scale-95 glow-pink";
+        retryBtn.innerText = "RETRY CHALLENGE";
+      }
+    }
+
+    // Restart game cycle
+    function restartQuiz() {
+      startQuiz();
+    }
+  </script>
+</body>
+</html>
